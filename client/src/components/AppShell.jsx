@@ -635,7 +635,15 @@ export default function AppShell() {
               )}
             </div>
 
-            <div className="top-avatar">{initials}</div>
+            <button
+  type="button"
+  className="top-avatar"
+  onClick={() => navigate("/app/settings")}
+  title="Open Settings"
+  aria-label="Open Settings"
+>
+  {initials}
+</button>
           </div>
         </header>
 
